@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+	<TargetFramework>net10.0</TargetFramework>
+	<Nullable>enable</Nullable>
+	<ImplicitUsings>enable</ImplicitUsings>
+	<IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+	<PackageReference Include="AutoFixture" Version="4.18.1" />
+	<PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.3.0" />
+	<PackageReference Include="xunit.runner.visualstudio" Version="3.1.5">
+	  <PrivateAssets>all</PrivateAssets>
+	  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+	</PackageReference>
+	<PackageReference Include="FluentAssertions" Version="8.8.0" />
+	<PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.5" />
+	<PackageReference Include="xunit.v3" Version="3.2.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<ProjectReference Include="..\ProvaTecnica.Api\ProvaTecnica.Api.csproj" />
+  </ItemGroup>
+
+</Project>

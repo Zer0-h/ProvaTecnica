@@ -1,0 +1,1206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0010E35E-E849-4403-BC54-A4DED46C9B3E}|ProvaTecnica.Infrastructure.Tests\\ProvaTecnica.Infrastructure.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure.tests\\repository\\fsclientrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0010E35E-E849-4403-BC54-A4DED46C9B3E}|ProvaTecnica.Infrastructure.Tests\\ProvaTecnica.Infrastructure.Tests.csproj|solutionrelative:provatecnica.infrastructure.tests\\repository\\fsclientrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application.tests\\services\\hotelservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|solutionrelative:provatecnica.application.tests\\services\\hotelservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application.tests\\services\\clientservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|solutionrelative:provatecnica.application.tests\\services\\clientservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application.tests\\services\\hotelbookingservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|solutionrelative:provatecnica.application.tests\\services\\hotelbookingservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{515A4F42-D188-490C-9AF9-44B26FC55D0E}|ProvaTecnica.Api.Tests\\ProvaTecnica.Api.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.api.tests\\controllers\\hotelbookingcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{515A4F42-D188-490C-9AF9-44B26FC55D0E}|ProvaTecnica.Api.Tests\\ProvaTecnica.Api.Tests.csproj|solutionrelative:provatecnica.api.tests\\controllers\\hotelbookingcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application.tests\\validators\\clientvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|solutionrelative:provatecnica.application.tests\\validators\\clientvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{515A4F42-D188-490C-9AF9-44B26FC55D0E}|ProvaTecnica.Api.Tests\\ProvaTecnica.Api.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.api.tests\\controllers\\hotelcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{515A4F42-D188-490C-9AF9-44B26FC55D0E}|ProvaTecnica.Api.Tests\\ProvaTecnica.Api.Tests.csproj|solutionrelative:provatecnica.api.tests\\controllers\\hotelcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{515A4F42-D188-490C-9AF9-44B26FC55D0E}|ProvaTecnica.Api.Tests\\ProvaTecnica.Api.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.api.tests\\controllers\\clientcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{515A4F42-D188-490C-9AF9-44B26FC55D0E}|ProvaTecnica.Api.Tests\\ProvaTecnica.Api.Tests.csproj|solutionrelative:provatecnica.api.tests\\controllers\\clientcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application.tests\\provatecnica.application.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|solutionrelative:provatecnica.application.tests\\provatecnica.application.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure\\repositories\\sqlite\\efrepositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|solutionrelative:provatecnica.infrastructure\\repositories\\sqlite\\efrepositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure\\repositories\\sqlite\\hotelbooking\\efhotelbookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|solutionrelative:provatecnica.infrastructure\\repositories\\sqlite\\hotelbooking\\efhotelbookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure\\repositories\\sqlite\\hotel\\efhotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|solutionrelative:provatecnica.infrastructure\\repositories\\sqlite\\hotel\\efhotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure\\repositories\\sqlite\\client\\efclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|solutionrelative:provatecnica.infrastructure\\repositories\\sqlite\\client\\efclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure\\repositories\\filesystem\\hotelbooking\\fshotelbookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|solutionrelative:provatecnica.infrastructure\\repositories\\filesystem\\hotelbooking\\fshotelbookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure\\repositories\\filesystem\\filesystemrepositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|solutionrelative:provatecnica.infrastructure\\repositories\\filesystem\\filesystemrepositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure\\repositories\\filesystem\\hotel\\fshotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|solutionrelative:provatecnica.infrastructure\\repositories\\filesystem\\hotel\\fshotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure\\repositories\\filesystem\\client\\fsclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|solutionrelative:provatecnica.infrastructure\\repositories\\filesystem\\client\\fsclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|solutionrelative:provatecnica.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure\\extensions\\infrastructureserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|solutionrelative:provatecnica.infrastructure\\extensions\\infrastructureserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.domain\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|solutionrelative:provatecnica.domain\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.domain\\interfaces\\ihotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|solutionrelative:provatecnica.domain\\interfaces\\ihotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.domain\\interfaces\\ihotelbookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|solutionrelative:provatecnica.domain\\interfaces\\ihotelbookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.domain\\interfaces\\iclientrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|solutionrelative:provatecnica.domain\\interfaces\\iclientrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.domain\\entities\\hotelentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|solutionrelative:provatecnica.domain\\entities\\hotelentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.domain\\entities\\hotelbookingentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|solutionrelative:provatecnica.domain\\entities\\hotelbookingentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.domain\\entities\\fsmetadataentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|solutionrelative:provatecnica.domain\\entities\\fsmetadataentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.domain\\entities\\cliententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|solutionrelative:provatecnica.domain\\entities\\cliententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.domain\\configuration\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|solutionrelative:provatecnica.domain\\configuration\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\validators\\hotelvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\validators\\hotelvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\validators\\hotelbookingvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\validators\\hotelbookingvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\validators\\clientvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\validators\\clientvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\services\\hotelbooking\\hotelbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\services\\hotelbooking\\hotelbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\services\\hotel\\hotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\services\\hotel\\hotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\services\\client\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\services\\client\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\interfaces\\hotelbooking\\ihotelbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\interfaces\\hotelbooking\\ihotelbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\interfaces\\hotel\\ihotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\interfaces\\hotel\\ihotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\interfaces\\client\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\interfaces\\client\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\dtos\\hotelbooking\\updatehotelbookingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\dtos\\hotelbooking\\updatehotelbookingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\dtos\\hotelbooking\\hotelbookingresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\dtos\\hotelbooking\\hotelbookingresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\dtos\\hotelbooking\\createhotelbookingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\dtos\\hotelbooking\\createhotelbookingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\dtos\\hotel\\hotelresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\dtos\\hotel\\hotelresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\dtos\\hotel\\createhotelrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\dtos\\hotel\\createhotelrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\dtos\\client\\updateclientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\dtos\\client\\updateclientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\dtos\\client\\createclientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\dtos\\client\\createclientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\dtos\\client\\clientresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\dtos\\client\\clientresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|solutionrelative:provatecnica.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|solutionrelative:provatecnica.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|solutionrelative:provatecnica.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.api\\extensions\\applicationserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|solutionrelative:provatecnica.api\\extensions\\applicationserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.api\\controllers\\hotelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|solutionrelative:provatecnica.api\\controllers\\hotelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.api\\controllers\\hotelbookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|solutionrelative:provatecnica.api\\controllers\\hotelbookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.api\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|solutionrelative:provatecnica.api\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\dtos\\hotel\\updatehotelrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\dtos\\hotel\\updatehotelrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application\\provatecnica.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4881196C-149E-6299-130A-1328EE69C4E4}|ProvaTecnica.Application\\ProvaTecnica.Application.csproj|solutionrelative:provatecnica.application\\provatecnica.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|solutionrelative:provatecnica.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.api\\provatecnica.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E2C87871-704F-5A47-27FE-D54465F64194}|ProvaTecnica.Api\\ProvaTecnica.Api.csproj|solutionrelative:provatecnica.api\\provatecnica.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDA650A-C799-4300-BBCF-805641DD3BBE}|ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.integrationtests\\hotelbooking\\hotelbookingintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDA650A-C799-4300-BBCF-805641DD3BBE}|ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj|solutionrelative:provatecnica.integrationtests\\hotelbooking\\hotelbookingintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDA650A-C799-4300-BBCF-805641DD3BBE}|ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.integrationtests\\hotel\\hotelintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDA650A-C799-4300-BBCF-805641DD3BBE}|ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj|solutionrelative:provatecnica.integrationtests\\hotel\\hotelintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDA650A-C799-4300-BBCF-805641DD3BBE}|ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.integrationtests\\client\\clientintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDA650A-C799-4300-BBCF-805641DD3BBE}|ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj|solutionrelative:provatecnica.integrationtests\\client\\clientintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDA650A-C799-4300-BBCF-805641DD3BBE}|ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.integrationtests\\integrationtestbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDA650A-C799-4300-BBCF-805641DD3BBE}|ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj|solutionrelative:provatecnica.integrationtests\\integrationtestbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDA650A-C799-4300-BBCF-805641DD3BBE}|ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.integrationtests\\testwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDA650A-C799-4300-BBCF-805641DD3BBE}|ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj|solutionrelative:provatecnica.integrationtests\\testwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0010E35E-E849-4403-BC54-A4DED46C9B3E}|ProvaTecnica.Infrastructure.Tests\\ProvaTecnica.Infrastructure.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure.tests\\repository\\fshotelbookingrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0010E35E-E849-4403-BC54-A4DED46C9B3E}|ProvaTecnica.Infrastructure.Tests\\ProvaTecnica.Infrastructure.Tests.csproj|solutionrelative:provatecnica.infrastructure.tests\\repository\\fshotelbookingrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0010E35E-E849-4403-BC54-A4DED46C9B3E}|ProvaTecnica.Infrastructure.Tests\\ProvaTecnica.Infrastructure.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure.tests\\repository\\fshotelrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0010E35E-E849-4403-BC54-A4DED46C9B3E}|ProvaTecnica.Infrastructure.Tests\\ProvaTecnica.Infrastructure.Tests.csproj|solutionrelative:provatecnica.infrastructure.tests\\repository\\fshotelrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application.tests\\validators\\hotelvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|solutionrelative:provatecnica.application.tests\\validators\\hotelvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.application.tests\\validators\\hotelbookingvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D02D76DA-66D5-4815-A219-C1FB254D65BE}|ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj|solutionrelative:provatecnica.application.tests\\validators\\hotelbookingvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0010E35E-E849-4403-BC54-A4DED46C9B3E}|ProvaTecnica.Infrastructure.Tests\\ProvaTecnica.Infrastructure.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure.tests\\provatecnica.infrastructure.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0010E35E-E849-4403-BC54-A4DED46C9B3E}|ProvaTecnica.Infrastructure.Tests\\ProvaTecnica.Infrastructure.Tests.csproj|solutionrelative:provatecnica.infrastructure.tests\\provatecnica.infrastructure.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDA650A-C799-4300-BBCF-805641DD3BBE}|ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.integrationtests\\provatecnica.integrationtests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EBDA650A-C799-4300-BBCF-805641DD3BBE}|ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj|solutionrelative:provatecnica.integrationtests\\provatecnica.integrationtests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{515A4F42-D188-490C-9AF9-44B26FC55D0E}|ProvaTecnica.Api.Tests\\ProvaTecnica.Api.Tests.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.api.tests\\provatecnica.api.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{515A4F42-D188-490C-9AF9-44B26FC55D0E}|ProvaTecnica.Api.Tests\\ProvaTecnica.Api.Tests.csproj|solutionrelative:provatecnica.api.tests\\provatecnica.api.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.infrastructure\\provatecnica.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A619F756-F26D-55EE-EAD5-7C82C7AC61B4}|ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj|solutionrelative:provatecnica.infrastructure\\provatecnica.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|c:\\users\\zer0\\documents\\github\\provatecnica\\provatecnica.domain\\provatecnica.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D2793877-BE07-6DCA-59BA-387B9ED42C14}|ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj|solutionrelative:provatecnica.domain\\provatecnica.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "ProvaTecnica.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\appsettings.json",
+              "RelativeToolTip": "ProvaTecnica.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-13T15:49:14.629Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EfRepositoryBase.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\EfRepositoryBase.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\EfRepositoryBase.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\EfRepositoryBase.cs",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\EfRepositoryBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:30:56.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api.Tests\\Controllers\\ClientControllerTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Api.Tests\\Controllers\\ClientControllerTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api.Tests\\Controllers\\ClientControllerTests.cs",
+              "RelativeToolTip": "ProvaTecnica.Api.Tests\\Controllers\\ClientControllerTests.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAEAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:38:41.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HotelBookingControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api.Tests\\Controllers\\HotelBookingControllerTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Api.Tests\\Controllers\\HotelBookingControllerTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api.Tests\\Controllers\\HotelBookingControllerTests.cs",
+              "RelativeToolTip": "ProvaTecnica.Api.Tests\\Controllers\\HotelBookingControllerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:36:38.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HotelControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api.Tests\\Controllers\\HotelControllerTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Api.Tests\\Controllers\\HotelControllerTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api.Tests\\Controllers\\HotelControllerTests.cs",
+              "RelativeToolTip": "ProvaTecnica.Api.Tests\\Controllers\\HotelControllerTests.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAtwD4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:37:01.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProvaTecnica.Application.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj",
+              "RelativeToolTip": "ProvaTecnica.Application.Tests\\ProvaTecnica.Application.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T09:40:43.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\Services\\ClientServiceTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application.Tests\\Services\\ClientServiceTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\Services\\ClientServiceTests.cs",
+              "RelativeToolTip": "ProvaTecnica.Application.Tests\\Services\\ClientServiceTests.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAnwIEAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:42:05.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HotelBookingServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\Services\\HotelBookingServiceTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application.Tests\\Services\\HotelBookingServiceTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\Services\\HotelBookingServiceTests.cs",
+              "RelativeToolTip": "ProvaTecnica.Application.Tests\\Services\\HotelBookingServiceTests.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAYwL4AAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:40:19.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HotelServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\Services\\HotelServiceTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application.Tests\\Services\\HotelServiceTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\Services\\HotelServiceTests.cs",
+              "RelativeToolTip": "ProvaTecnica.Application.Tests\\Services\\HotelServiceTests.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAvwDwAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:40:11.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientValidatorTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\Validators\\ClientValidatorTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application.Tests\\Validators\\ClientValidatorTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\Validators\\ClientValidatorTests.cs",
+              "RelativeToolTip": "ProvaTecnica.Application.Tests\\Validators\\ClientValidatorTests.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:47:05.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FsClientRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure.Tests\\Repository\\FsClientRepositoryTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure.Tests\\Repository\\FsClientRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure.Tests\\Repository\\FsClientRepositoryTests.cs",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure.Tests\\Repository\\FsClientRepositoryTests.cs",
+              "ViewState": "AgIAACIBAAAAAAAAAAAewDcBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:56:29.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EfHotelBookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\HotelBooking\\EfHotelBookingRepository.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\HotelBooking\\EfHotelBookingRepository.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\HotelBooking\\EfHotelBookingRepository.cs",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\HotelBooking\\EfHotelBookingRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:11:58.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EfHotelRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\Hotel\\EfHotelRepository.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\Hotel\\EfHotelRepository.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\Hotel\\EfHotelRepository.cs",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\Hotel\\EfHotelRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:12:21.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EfClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\Client\\EfClientRepository.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\Client\\EfClientRepository.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\Client\\EfClientRepository.cs",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure\\Repositories\\Sqlite\\Client\\EfClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:11:18.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FsHotelBookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\HotelBooking\\FsHotelBookingRepository.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\HotelBooking\\FsHotelBookingRepository.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\HotelBooking\\FsHotelBookingRepository.cs",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\HotelBooking\\FsHotelBookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:06:10.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FileSystemRepositoryBase.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\FileSystemRepositoryBase.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\FileSystemRepositoryBase.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\FileSystemRepositoryBase.cs",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\FileSystemRepositoryBase.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAA8wFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:31:59.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FsHotelRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\Hotel\\FsHotelRepository.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\Hotel\\FsHotelRepository.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\Hotel\\FsHotelRepository.cs",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\Hotel\\FsHotelRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:04:54.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FsClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\Client\\FsClientRepository.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\Client\\FsClientRepository.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\Client\\FsClientRepository.cs",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure\\Repositories\\FileSystem\\Client\\FsClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:06:34.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:22:51.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "InfrastructureServiceExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Extensions\\InfrastructureServiceExtensions.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure\\Extensions\\InfrastructureServiceExtensions.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\Extensions\\InfrastructureServiceExtensions.cs",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure\\Extensions\\InfrastructureServiceExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:36:45.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Domain\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "ProvaTecnica.Domain\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:37:03.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IHotelRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Interfaces\\IHotelRepository.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Domain\\Interfaces\\IHotelRepository.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Interfaces\\IHotelRepository.cs",
+              "RelativeToolTip": "ProvaTecnica.Domain\\Interfaces\\IHotelRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:00:29.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IHotelBookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Interfaces\\IHotelBookingRepository.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Domain\\Interfaces\\IHotelBookingRepository.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Interfaces\\IHotelBookingRepository.cs",
+              "RelativeToolTip": "ProvaTecnica.Domain\\Interfaces\\IHotelBookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:00:14.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IClientRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Interfaces\\IClientRepositories.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Domain\\Interfaces\\IClientRepositories.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Interfaces\\IClientRepositories.cs",
+              "RelativeToolTip": "ProvaTecnica.Domain\\Interfaces\\IClientRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:36:16.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HotelEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Entities\\HotelEntity.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Domain\\Entities\\HotelEntity.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Entities\\HotelEntity.cs",
+              "RelativeToolTip": "ProvaTecnica.Domain\\Entities\\HotelEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:34:28.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "HotelBookingEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Entities\\HotelBookingEntity.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Domain\\Entities\\HotelBookingEntity.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Entities\\HotelBookingEntity.cs",
+              "RelativeToolTip": "ProvaTecnica.Domain\\Entities\\HotelBookingEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:34:48.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FsMetadataEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Entities\\FsMetadataEntity.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Domain\\Entities\\FsMetadataEntity.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Entities\\FsMetadataEntity.cs",
+              "RelativeToolTip": "ProvaTecnica.Domain\\Entities\\FsMetadataEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:03:05.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ClientEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Entities\\ClientEntity.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Domain\\Entities\\ClientEntity.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Entities\\ClientEntity.cs",
+              "RelativeToolTip": "ProvaTecnica.Domain\\Entities\\ClientEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:24:30.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Configuration\\AppSettings.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Domain\\Configuration\\AppSettings.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\Configuration\\AppSettings.cs",
+              "RelativeToolTip": "ProvaTecnica.Domain\\Configuration\\AppSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:23:21.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HotelValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Validators\\HotelValidator.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\Validators\\HotelValidator.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Validators\\HotelValidator.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\Validators\\HotelValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:44:18.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HotelBookingValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Validators\\HotelBookingValidator.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\Validators\\HotelBookingValidator.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Validators\\HotelBookingValidator.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\Validators\\HotelBookingValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:45:06.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ClientValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Validators\\ClientValidator.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\Validators\\ClientValidator.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Validators\\ClientValidator.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\Validators\\ClientValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:44:47.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HotelBookingService.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Services\\HotelBooking\\HotelBookingService.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\Services\\HotelBooking\\HotelBookingService.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Services\\HotelBooking\\HotelBookingService.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\Services\\HotelBooking\\HotelBookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:35:19.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "HotelService.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Services\\Hotel\\HotelService.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\Services\\Hotel\\HotelService.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Services\\Hotel\\HotelService.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\Services\\Hotel\\HotelService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:35:52.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ClientService.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Services\\Client\\ClientService.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\Services\\Client\\ClientService.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Services\\Client\\ClientService.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\Services\\Client\\ClientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:22:26.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IHotelBookingService.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Interfaces\\HotelBooking\\IHotelBookingService.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\Interfaces\\HotelBooking\\IHotelBookingService.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Interfaces\\HotelBooking\\IHotelBookingService.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\Interfaces\\HotelBooking\\IHotelBookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:56:47.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IHotelService.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Interfaces\\Hotel\\IHotelService.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\Interfaces\\Hotel\\IHotelService.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Interfaces\\Hotel\\IHotelService.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\Interfaces\\Hotel\\IHotelService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:56:58.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IClientService.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Interfaces\\Client\\IClientService.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\Interfaces\\Client\\IClientService.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\Interfaces\\Client\\IClientService.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\Interfaces\\Client\\IClientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:55:52.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UpdateHotelBookingRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\HotelBooking\\UpdateHotelBookingRequest.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\DTOs\\HotelBooking\\UpdateHotelBookingRequest.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\HotelBooking\\UpdateHotelBookingRequest.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\DTOs\\HotelBooking\\UpdateHotelBookingRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:29:01.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "HotelBookingResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\HotelBooking\\HotelBookingResponse.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\DTOs\\HotelBooking\\HotelBookingResponse.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\HotelBooking\\HotelBookingResponse.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\DTOs\\HotelBooking\\HotelBookingResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:28:41.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CreateHotelBookingRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\HotelBooking\\CreateHotelBookingRequest.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\DTOs\\HotelBooking\\CreateHotelBookingRequest.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\HotelBooking\\CreateHotelBookingRequest.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\DTOs\\HotelBooking\\CreateHotelBookingRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:28:54.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "HotelResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\Hotel\\HotelResponse.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\DTOs\\Hotel\\HotelResponse.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\Hotel\\HotelResponse.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\DTOs\\Hotel\\HotelResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:25:35.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CreateHotelRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\Hotel\\CreateHotelRequest.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\DTOs\\Hotel\\CreateHotelRequest.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\Hotel\\CreateHotelRequest.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\DTOs\\Hotel\\CreateHotelRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:26:29.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UpdateClientRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\Client\\UpdateClientRequest.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\DTOs\\Client\\UpdateClientRequest.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\Client\\UpdateClientRequest.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\DTOs\\Client\\UpdateClientRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:28:31.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CreateClientRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\Client\\CreateClientRequest.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\DTOs\\Client\\CreateClientRequest.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\Client\\CreateClientRequest.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\DTOs\\Client\\CreateClientRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:27:58.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ClientResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\Client\\ClientResponse.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\DTOs\\Client\\ClientResponse.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\Client\\ClientResponse.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\DTOs\\Client\\ClientResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:26:57.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Program.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Program.cs",
+              "RelativeToolTip": "ProvaTecnica.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T15:44:40.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Api\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "ProvaTecnica.Api\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:31:20.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ApplicationServiceExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Extensions\\ApplicationServiceExtensions.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Api\\Extensions\\ApplicationServiceExtensions.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Extensions\\ApplicationServiceExtensions.cs",
+              "RelativeToolTip": "ProvaTecnica.Api\\Extensions\\ApplicationServiceExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:19:52.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "HotelsController.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Controllers\\HotelsController.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Api\\Controllers\\HotelsController.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Controllers\\HotelsController.cs",
+              "RelativeToolTip": "ProvaTecnica.Api\\Controllers\\HotelsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:35:40.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "HotelBookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Controllers\\HotelBookingsController.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Api\\Controllers\\HotelBookingsController.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Controllers\\HotelBookingsController.cs",
+              "RelativeToolTip": "ProvaTecnica.Api\\Controllers\\HotelBookingsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:34:58.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ClientsController.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Controllers\\ClientsController.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Api\\Controllers\\ClientsController.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Controllers\\ClientsController.cs",
+              "RelativeToolTip": "ProvaTecnica.Api\\Controllers\\ClientsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:21:48.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UpdateHotelRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\Hotel\\UpdateHotelRequest.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\DTOs\\Hotel\\UpdateHotelRequest.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\DTOs\\Hotel\\UpdateHotelRequest.cs",
+              "RelativeToolTip": "ProvaTecnica.Application\\DTOs\\Hotel\\UpdateHotelRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:26:39.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ProvaTecnica.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\ProvaTecnica.Application.csproj",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application\\ProvaTecnica.Application.csproj",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application\\ProvaTecnica.Application.csproj",
+              "RelativeToolTip": "ProvaTecnica.Application\\ProvaTecnica.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T08:15:41.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ProvaTecnica.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ProvaTecnica.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-14T09:19:15.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "FsHotelRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure.Tests\\Repository\\FsHotelRepositoryTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure.Tests\\Repository\\FsHotelRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure.Tests\\Repository\\FsHotelRepositoryTests.cs",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure.Tests\\Repository\\FsHotelRepositoryTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:54:44.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "TestWebApplicationFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.IntegrationTests\\TestWebApplicationFactory.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.IntegrationTests\\TestWebApplicationFactory.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.IntegrationTests\\TestWebApplicationFactory.cs",
+              "RelativeToolTip": "ProvaTecnica.IntegrationTests\\TestWebApplicationFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:51:59.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "HotelBookingIntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.IntegrationTests\\HotelBooking\\HotelBookingIntegrationTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.IntegrationTests\\HotelBooking\\HotelBookingIntegrationTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.IntegrationTests\\HotelBooking\\HotelBookingIntegrationTests.cs",
+              "RelativeToolTip": "ProvaTecnica.IntegrationTests\\HotelBooking\\HotelBookingIntegrationTests.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAIAwwKkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:52:58.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ProvaTecnica.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\ProvaTecnica.Api.csproj",
+              "RelativeDocumentMoniker": "ProvaTecnica.Api\\ProvaTecnica.Api.csproj",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api\\ProvaTecnica.Api.csproj",
+              "RelativeToolTip": "ProvaTecnica.Api\\ProvaTecnica.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-13T15:49:13.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "HotelIntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.IntegrationTests\\Hotel\\HotelIntegrationTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.IntegrationTests\\Hotel\\HotelIntegrationTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.IntegrationTests\\Hotel\\HotelIntegrationTests.cs",
+              "RelativeToolTip": "ProvaTecnica.IntegrationTests\\Hotel\\HotelIntegrationTests.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAIAwwO4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:51:17.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ClientIntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.IntegrationTests\\Client\\ClientIntegrationTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.IntegrationTests\\Client\\ClientIntegrationTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.IntegrationTests\\Client\\ClientIntegrationTests.cs",
+              "RelativeToolTip": "ProvaTecnica.IntegrationTests\\Client\\ClientIntegrationTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:50:07.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "FsHotelBookingRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure.Tests\\Repository\\FsHotelBookingRepositoryTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure.Tests\\Repository\\FsHotelBookingRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure.Tests\\Repository\\FsHotelBookingRepositoryTests.cs",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure.Tests\\Repository\\FsHotelBookingRepositoryTests.cs",
+              "ViewState": "AgIAAOwAAAAAAAAAAAAqwFQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:57:19.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "HotelValidatorTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\Validators\\HotelValidatorTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application.Tests\\Validators\\HotelValidatorTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\Validators\\HotelValidatorTests.cs",
+              "RelativeToolTip": "ProvaTecnica.Application.Tests\\Validators\\HotelValidatorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:47:38.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IntegrationTestBase.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.IntegrationTests\\IntegrationTestBase.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.IntegrationTests\\IntegrationTestBase.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.IntegrationTests\\IntegrationTestBase.cs",
+              "RelativeToolTip": "ProvaTecnica.IntegrationTests\\IntegrationTestBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T10:19:22.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "HotelBookingValidatorTests.cs",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\Validators\\HotelBookingValidatorTests.cs",
+              "RelativeDocumentMoniker": "ProvaTecnica.Application.Tests\\Validators\\HotelBookingValidatorTests.cs",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Application.Tests\\Validators\\HotelBookingValidatorTests.cs",
+              "RelativeToolTip": "ProvaTecnica.Application.Tests\\Validators\\HotelBookingValidatorTests.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:46:57.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ProvaTecnica.Infrastructure.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure.Tests\\ProvaTecnica.Infrastructure.Tests.csproj",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure.Tests\\ProvaTecnica.Infrastructure.Tests.csproj",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure.Tests\\ProvaTecnica.Infrastructure.Tests.csproj",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure.Tests\\ProvaTecnica.Infrastructure.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T09:55:30.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ProvaTecnica.IntegrationTests.csproj",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj",
+              "RelativeDocumentMoniker": "ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj",
+              "RelativeToolTip": "ProvaTecnica.IntegrationTests\\ProvaTecnica.IntegrationTests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T09:29:04.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ProvaTecnica.Api.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api.Tests\\ProvaTecnica.Api.Tests.csproj",
+              "RelativeDocumentMoniker": "ProvaTecnica.Api.Tests\\ProvaTecnica.Api.Tests.csproj",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Api.Tests\\ProvaTecnica.Api.Tests.csproj",
+              "RelativeToolTip": "ProvaTecnica.Api.Tests\\ProvaTecnica.Api.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T09:27:31.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ProvaTecnica.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj",
+              "RelativeToolTip": "ProvaTecnica.Infrastructure\\ProvaTecnica.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T08:16:05.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ProvaTecnica.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj",
+              "RelativeDocumentMoniker": "ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj",
+              "ToolTip": "C:\\Users\\Zer0\\Documents\\GitHub\\ProvaTecnica\\ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj",
+              "RelativeToolTip": "ProvaTecnica.Domain\\ProvaTecnica.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T08:15:59.582Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

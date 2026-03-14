@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="ProvaTecnica.Api.Tests/ProvaTecnica.Api.Tests.csproj" Id="515a4f42-d188-490c-9af9-44b26fc55d0e" />
+    <Project Path="ProvaTecnica.Application.Tests/ProvaTecnica.Application.Tests.csproj" Id="d02d76da-66d5-4815-a219-c1fb254d65be" />
+    <Project Path="ProvaTecnica.Infrastructure.Tests/ProvaTecnica.Infrastructure.Tests.csproj" Id="0010e35e-e849-4403-bc54-a4ded46c9b3e" />
+    <Project Path="ProvaTecnica.IntegrationTests/ProvaTecnica.IntegrationTests.csproj" Id="ebda650a-c799-4300-bbcf-805641dd3bbe" />
+  </Folder>
+  <Project Path="ProvaTecnica.Api/ProvaTecnica.Api.csproj" />
+  <Project Path="ProvaTecnica.Application/ProvaTecnica.Application.csproj" />
+  <Project Path="ProvaTecnica.Domain/ProvaTecnica.Domain.csproj" />
+  <Project Path="ProvaTecnica.Infrastructure/ProvaTecnica.Infrastructure.csproj" />
+</Solution>

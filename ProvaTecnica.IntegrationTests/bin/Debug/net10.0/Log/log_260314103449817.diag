@@ -1,0 +1,21 @@
+2026-03-14T10:34:49.8226852+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 1.9.1+cb5afc3bb9bb01ebd75b57f89e8358b914ee2a49
+2026-03-14T10:34:49.8285654+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-03-14T10:34:49.8291100+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-03-14T10:34:49.8291138+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 10:34:49.810
+2026-03-14T10:34:49.8291566+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 28608
+2026-03-14T10:34:49.8291718+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.4
+2026-03-14T10:34:49.8291800+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.4\System.Private.CoreLib.dll
+2026-03-14T10:34:49.8291839+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-03-14T10:34:49.8292334+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\Zer0\Documents\GitHub\ProvaTecnica\ProvaTecnica.IntegrationTests\bin\Debug\net10.0\ProvaTecnica.IntegrationTests.dll
+2026-03-14T10:34:49.8293242+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\Zer0\Documents\GitHub\ProvaTecnica\ProvaTecnica.IntegrationTests\bin\Debug\net10.0\Log --results-directory C:\Users\Zer0\Documents\GitHub\ProvaTecnica\TestResults --client-port 59896'
+2026-03-14T10:34:49.8298593+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-03-14T10:34:49.8428220+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-03-14T10:34:49.8524969+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-03-14T10:34:49.9950607+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '3.2.2' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-03-14T10:34:50.0012325+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v3.2.2+728c1dce01 (64-bit .NET 10.0.4)
+2026-03-14T10:34:50.0286686+00:00 xUnit.net INFORMATION   Discovering: ProvaTecnica.IntegrationTests
+2026-03-14T10:34:50.0579708+00:00 xUnit.net INFORMATION   Discovered:  ProvaTecnica.IntegrationTests
+2026-03-14T10:34:50.0730256+00:00 xUnit.net INFORMATION   Starting:    ProvaTecnica.IntegrationTests
+2026-03-14T10:34:50.6512188+00:00 xUnit.net INFORMATION   Finished:    ProvaTecnica.IntegrationTests (ID = '1206f6ecad043829cf9ba8504e95515c911675c5361b16eabd11006386ccc0c2')
+2026-03-14T10:34:50.6544921+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-03-14T10:34:50.6575197+00:00 xUnit.net INFORMATION    ProvaTecnica.IntegrationTests  Total: 26, Errors: 0, Failed: 0, Skipped: 0, Not Run: 0, Time: 0.581s

@@ -1,0 +1,70 @@
+2026-03-14T09:58:41.5692062+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 1.9.1+cb5afc3bb9bb01ebd75b57f89e8358b914ee2a49
+2026-03-14T09:58:41.5748302+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-03-14T09:58:41.5753759+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-03-14T09:58:41.5753798+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 09:58:41.556
+2026-03-14T09:58:41.5754262+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 12772
+2026-03-14T09:58:41.5754412+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.4
+2026-03-14T09:58:41.5754487+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.4\System.Private.CoreLib.dll
+2026-03-14T09:58:41.5754524+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-03-14T09:58:41.5755180+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\Zer0\Documents\GitHub\ProvaTecnica\ProvaTecnica.IntegrationTests\bin\Debug\net10.0\ProvaTecnica.IntegrationTests.dll
+2026-03-14T09:58:41.5756006+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\Zer0\Documents\GitHub\ProvaTecnica\ProvaTecnica.IntegrationTests\bin\Debug\net10.0\Log --results-directory C:\Users\Zer0\Documents\GitHub\ProvaTecnica\TestResults --client-port 51550'
+2026-03-14T09:58:41.5760800+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-03-14T09:58:41.5874626+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-03-14T09:58:41.5958314+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-03-14T09:58:41.7349872+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '3.2.2' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-03-14T09:58:41.7409685+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v3.2.2+728c1dce01 (64-bit .NET 10.0.4)
+2026-03-14T09:58:41.7697246+00:00 xUnit.net INFORMATION   Discovering: ProvaTecnica.IntegrationTests
+2026-03-14T09:58:41.7961721+00:00 xUnit.net INFORMATION   Discovered:  ProvaTecnica.IntegrationTests
+2026-03-14T09:58:41.8103791+00:00 xUnit.net INFORMATION   Starting:    ProvaTecnica.IntegrationTests
+2026-03-14T09:58:42.5771360+00:00 xUnit.net ERROR     ProvaTecnica.IntegrationTests.Hotel.HotelsIntegrationTests.GetAll_EmptyState_Returns200WithEmptyArray [FAIL]
+2026-03-14T09:58:42.5774056+00:00 xUnit.net INFORMATION       Expected body to be empty, but found at least one item {
+2026-03-14T09:58:42.5774127+00:00 xUnit.net INFORMATION           ProvaTecnica.Application.DTOs.Hotel.HotelResponse
+2026-03-14T09:58:42.5774133+00:00 xUnit.net INFORMATION           {
+2026-03-14T09:58:42.5774138+00:00 xUnit.net INFORMATION               Address = "New Address",
+2026-03-14T09:58:42.5774142+00:00 xUnit.net INFORMATION               CreatedDate = <2026-03-14 09:58:42.386690>,
+2026-03-14T09:58:42.5774145+00:00 xUnit.net INFORMATION               Id = 1,
+2026-03-14T09:58:42.5774149+00:00 xUnit.net INFORMATION               Name = "New Name"
+2026-03-14T09:58:42.5774153+00:00 xUnit.net INFORMATION           }
+2026-03-14T09:58:42.5774156+00:00 xUnit.net INFORMATION       }.
+2026-03-14T09:58:42.5776685+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-03-14T09:58:42.5779460+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+2026-03-14T09:58:42.5779559+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+2026-03-14T09:58:42.5779591+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+2026-03-14T09:58:42.5779690+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+2026-03-14T09:58:42.5779715+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+2026-03-14T09:58:42.5779741+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+2026-03-14T09:58:42.5779805+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.GivenSelector`1.FailWith(String message, Object[] args)
+2026-03-14T09:58:42.5779840+00:00 xUnit.net INFORMATION            at FluentAssertions.Collections.GenericCollectionAssertions`3.<>c__DisplayClass10_0.<BeEmpty>b__0(AssertionChain chain)
+2026-03-14T09:58:42.5779871+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.AssertionChain.WithExpectation(String message, Action`1 chain, Object[] args)
+2026-03-14T09:58:42.5779899+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.AssertionChain.WithExpectation(String message, Action`1 chain)
+2026-03-14T09:58:42.5779930+00:00 xUnit.net INFORMATION            at FluentAssertions.Collections.GenericCollectionAssertions`3.BeEmpty(String because, Object[] becauseArgs)
+2026-03-14T09:58:42.5780010+00:00 xUnit.net INFORMATION         C:\Users\Zer0\Documents\GitHub\ProvaTecnica\ProvaTecnica.IntegrationTests\Hotel\HotelIntegrationTests.cs(23,0): at ProvaTecnica.IntegrationTests.Hotel.HotelsIntegrationTests.GetAll_EmptyState_Returns200WithEmptyArray()
+2026-03-14T09:58:42.5780019+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-03-14T09:58:42.5784984+00:00 xUnit.net ERROR     ProvaTecnica.IntegrationTests.Client.ClientsIntegrationTests.GetAll_EmptyState_Returns200WithEmptyArray [FAIL]
+2026-03-14T09:58:42.5785065+00:00 xUnit.net INFORMATION       Expected body to be empty, but found at least one item {
+2026-03-14T09:58:42.5785071+00:00 xUnit.net INFORMATION           ProvaTecnica.Application.DTOs.Client.ClientResponse
+2026-03-14T09:58:42.5785075+00:00 xUnit.net INFORMATION           {
+2026-03-14T09:58:42.5785079+00:00 xUnit.net INFORMATION               Address = "Carrer Major, 1",
+2026-03-14T09:58:42.5785083+00:00 xUnit.net INFORMATION               CreatedDate = <2026-03-14 09:58:42.3867214>,
+2026-03-14T09:58:42.5785087+00:00 xUnit.net INFORMATION               Id = 1,
+2026-03-14T09:58:42.5785090+00:00 xUnit.net INFORMATION               Name = "Joan Puig",
+2026-03-14T09:58:42.5785094+00:00 xUnit.net INFORMATION               Phone = "600111222"
+2026-03-14T09:58:42.5785097+00:00 xUnit.net INFORMATION           }
+2026-03-14T09:58:42.5785125+00:00 xUnit.net INFORMATION       }.
+2026-03-14T09:58:42.5785211+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-03-14T09:58:42.5785253+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+2026-03-14T09:58:42.5785281+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+2026-03-14T09:58:42.5785311+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.AssertionScope.AddPreFormattedFailure(String formattedFailureMessage)
+2026-03-14T09:58:42.5785335+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+2026-03-14T09:58:42.5785380+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.AssertionChain.FailWith(Func`1 getFailureReason)
+2026-03-14T09:58:42.5785406+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.AssertionChain.FailWith(String message, Object[] args)
+2026-03-14T09:58:42.5785431+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.GivenSelector`1.FailWith(String message, Object[] args)
+2026-03-14T09:58:42.5785465+00:00 xUnit.net INFORMATION            at FluentAssertions.Collections.GenericCollectionAssertions`3.<>c__DisplayClass10_0.<BeEmpty>b__0(AssertionChain chain)
+2026-03-14T09:58:42.5785519+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.AssertionChain.WithExpectation(String message, Action`1 chain, Object[] args)
+2026-03-14T09:58:42.5785546+00:00 xUnit.net INFORMATION            at FluentAssertions.Execution.AssertionChain.WithExpectation(String message, Action`1 chain)
+2026-03-14T09:58:42.5785578+00:00 xUnit.net INFORMATION            at FluentAssertions.Collections.GenericCollectionAssertions`3.BeEmpty(String because, Object[] becauseArgs)
+2026-03-14T09:58:42.5785634+00:00 xUnit.net INFORMATION         C:\Users\Zer0\Documents\GitHub\ProvaTecnica\ProvaTecnica.IntegrationTests\Client\ClientIntegrationTests.cs(23,0): at ProvaTecnica.IntegrationTests.Client.ClientsIntegrationTests.GetAll_EmptyState_Returns200WithEmptyArray()
+2026-03-14T09:58:42.5785642+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-03-14T09:58:42.5966756+00:00 xUnit.net INFORMATION   Finished:    ProvaTecnica.IntegrationTests (ID = '1206f6ecad043829cf9ba8504e95515c911675c5361b16eabd11006386ccc0c2')
+2026-03-14T09:58:42.6000679+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-03-14T09:58:42.6030262+00:00 xUnit.net INFORMATION    ProvaTecnica.IntegrationTests  Total: 25, Errors: 0, Failed: 2, Skipped: 0, Not Run: 0, Time: 0.789s
